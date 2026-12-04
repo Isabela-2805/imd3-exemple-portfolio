@@ -10,3 +10,44 @@
   display: flex;
   gap: 1rem;
 }
+
+img {
+  width: 600px;
+  height: auto;
+  position: center;
+}
+.projects {
+  color: #200001;
+}
+p {
+  font-size: 1rem;
+  margin-bottom: 1rem;
+  color: #ffffff;
+}
+
+h1 {
+  font-size: 20rem;
+  margin-bottom: 1rem;
+  font-family: "Imperial Script", cursive;
+}
+
+h2 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  font-family: "Imperial Script", cursive;
+  color: #ffffff;
+}
+
+h3 {
+  font-size: 0.5rem;
+  margin-bottom: 1rem;
+  font-family: "Albert Sans", sans-serif;
+  color: #9c5175;
+}
+
+h4 {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+  font-family: "Imperial Script", cursive;
+  color: #ffffff;
+}
