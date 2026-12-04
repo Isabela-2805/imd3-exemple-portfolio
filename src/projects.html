@@ -1,0 +1,21 @@
+<extends src="components/layout.html">
+  <block name="content">
+    <h1>Projets</h1>
+    <include
+      src="components/project-teaser.html"
+      locals='{"title": "Projet 1", "description": "Description du projet 1", "url": "projet-1.html"}'
+    ></include>
+    <include
+      src="components/project-teaser.html"
+      locals='{"title": "Projet 2", "description": "Description du projet 2", "url": "projet-2.html"}'
+    ></include>
+    <include
+      src="components/project-teaser.html"
+      locals='{"title": "Projet 3", "description": "Description du projet 3", "url": "projet-3.html"}'
+    ></include>
+    <include
+      src="components/project-teaser.html"
+      locals='{"title": "Projet 4", "description": "Description du projet 4", "url": "projet-4.html"}'
+    ></include>
+  </block>
+</extends>
