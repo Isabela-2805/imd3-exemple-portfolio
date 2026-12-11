@@ -1,0 +1,14 @@
+.header-nav ul {
+  font-family: "Albert Sans", sans-serif;
+  font-size: 1.2rem;
+  background-color: #f4e6ec;
+  display: flex;
+  justify-content: center; /* horizontal */
+  align-items: center; /* vertical */
+  border-radius: 45px;
+  display: flex;
+}
+
+.header-nav li {
+  padding: 20px 30px 20px 30px;
+}
